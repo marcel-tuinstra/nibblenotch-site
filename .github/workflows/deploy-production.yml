@@ -17,13 +17,13 @@ permissions:
 
 jobs:
   deploy:
-    uses: Tuinstra-DEV/devops/.github/workflows/reusable-cd-nuxt-ssg.yml@e0c42537b088479a4f911805fc7cf33fcb4d599c
+    uses: Tuinstra-DEV/devops/.github/workflows/reusable-cd-nuxt-ssg.yml@14f67862d88db23c0ad68f68a16d81292da8febb
     secrets:
       DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
       DEPLOY_SSH_PRIVATE_KEY: ${{ secrets.DEPLOY_SSH_PRIVATE_KEY }}
     with:
       service-name: nibblenotch-site
-      image-name: ghcr.io/tuinstra-dev/nibblenotch-site
+      image-name: ghcr.io/marcel-tuinstra/nibblenotch-site
       environment: production
       restricted_deploy: true
       activate_website_digest: true

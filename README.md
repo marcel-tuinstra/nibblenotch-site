@@ -16,7 +16,7 @@ Then open http://localhost:8080.
 
 ## Release
 
-A push to `main` builds and scans the image, pushes it to `ghcr.io/tuinstra-dev/nibblenotch-site` and activates that exact digest on VPS01 through the restricted deploy endpoint of [Tuinstra-DEV/devops](https://github.com/Tuinstra-DEV/devops).
+A push to `main` builds and scans the image, pushes it to `ghcr.io/marcel-tuinstra/nibblenotch-site` and activates that exact digest on VPS01 through the restricted deploy endpoint of [Tuinstra-DEV/devops](https://github.com/Tuinstra-DEV/devops).
 
 A new app version: put the notarized `NibbleNotch-<year>.<month>.<iteration>.dmg` in `public/`, point both download buttons in `public/index.html` at it, and remove the old one.
 
