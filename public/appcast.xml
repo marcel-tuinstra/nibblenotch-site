@@ -4,17 +4,16 @@
     <title>NibbleNotch</title>
     <link>https://nibblenotch.app/</link>
     <item>
-      <title>NibbleNotch 2026.12.6</title>
-      <pubDate>Tue, 22 Dec 2026 13:55:37 +0000</pubDate>
-      <sparkle:version>2026.12.6</sparkle:version>
-      <sparkle:shortVersionString>2026.12.6</sparkle:shortVersionString>
+      <title>NibbleNotch 2026.12.7</title>
+      <pubDate>Thu, 24 Dec 2026 19:58:37 +0000</pubDate>
+      <sparkle:version>2026.12.7</sparkle:version>
+      <sparkle:shortVersionString>2026.12.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Finds the Docker volumes it used to miss: unnamed ones show after an hour instead of two days. Volumes, images, build cache and empty Colima space each have a row of their own.<br>
-Temporary files: work folders that Claude Code, Codex and other tools leave behind, once nothing in them has changed for a day. They go to the Trash, and stay when they hold git work that isn't anywhere else.<br>
-Stopped containers can go, with their unnamed volumes. Volumes with a name stay.<br>
-A heads-up when the disk Docker has in Colima is almost full.<br>
-Disk now says how much is waiting under Check these first, and how much it leaves alone because it is still in use or too recent.<br>]]></description>
-      <enclosure url="https://nibblenotch.app/NibbleNotch-2026.12.6.dmg" type="application/x-apple-diskimage" sparkle:edSignature="DjYbDKn6DMUxaSVdjb85y48gltkNW39+mgC0xLKzTf4Ef+Q4/Qckd3CDt6xxY6mcTNFrBXY6Nr7pcXVT1yiTBg==" length="3426116"/>
+      <description><![CDATA[Warns again when your disk drops under 50, 25 and 10 GB, also on the same day. The warning stays until you open NibbleNotch.<br>
+Notices a disk that fills up within a day, and names where the space went: "Only 24 GB free. Claude session: 46 GB".<br>
+Finds the throwaway folders that scripts and tests leave behind by the thousands. They share one row under Check these first and go to the Trash together. Folders that are in use, changed in the last day or hold git work stay.<br>
+A heads-up that came while NibbleNotch was open is no longer lost.<br>]]></description>
+      <enclosure url="https://nibblenotch.app/NibbleNotch-2026.12.7.dmg" type="application/x-apple-diskimage" sparkle:edSignature="WJDYLehTyeHOYCJ7WK6TCTnajJ8Kla1uBEhMUX3m5tGBT/hGrWaUmMwAtEJakgariD3zdW3lsqxq/jdQ6js8AQ==" length="3505287"/>
     </item>
   </channel>
 </rss>
