@@ -81,6 +81,14 @@
 },
 {
 "@type": "Question",
+"name": "Does it warn me when agents keep my Mac too busy?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Yes. When Claude Code or Codex keeps your Mac busy for 5 minutes, you get one line that names the project. A short burst of tests stays silent. Usage then shows advice you can copy into the chat. NibbleNotch doesn’t stop anything itself, and you can turn this heads-up off in Settings."
+}
+},
+{
+"@type": "Question",
 "name": "Why is NibbleNotch free?",
 "acceptedAnswer": {
 "@type": "Answer",
@@ -294,7 +302,7 @@ footer div{border-top:2px solid #2a0a1e1f;padding-top:28px;display:flex;flex-wra
       <li id="draait"><span class="bal"></span><h2><button type="button" aria-pressed="false" data-h="1"><span class="wat">Running</span>What did they leave running?</button></h2>
         <div class="uit"><div><p>Dev servers, simulators and containers that Claude Code or Codex left behind, with the memory they take. Stop asks them to quit; nothing is deleted.</p></div></div></li>
       <li id="verbruik"><span class="bal"></span><h2><button type="button" aria-pressed="false" data-h="2"><span class="wat">Usage</span>How long can you keep going?</button></h2>
-        <div class="uit"><div><p>NibbleNotch looks at your pace and tells you when your Claude or Codex limit runs out. In the last hour, that time takes over the notch.</p></div></div></li>
+        <div class="uit"><div><p>NibbleNotch looks at your pace and tells you when your Claude or Codex limit runs out. In the last hour, that time takes over the notch. You also see which project keeps your Mac busy.</p></div></div></li>
     </ol>
   </div>
   <div class="film-kolom">
@@ -340,7 +348,7 @@ footer div{border-top:2px solid #2a0a1e1f;padding-top:28px;display:flex;flex-wra
     <div>
       <span class="ic" aria-hidden="true"><svg viewBox="0 0 28 28"><rect x="3" y="9" width="22" height="10" rx="5" fill="#FF5A1F"/><circle cx="9" cy="14" r="2" fill="#2A0A1E"/><path d="M13 14h8" stroke="#2A0A1E" stroke-width="2.2" stroke-linecap="round"/></svg></span>
       <h3 id="seintje">A heads-up, not a siren</h3>
-      <p>When your limit is almost up, or a dev server has been left running for hours, you get one line at the top of your screen. That’s it.</p>
+      <p>When your limit is almost up, a dev server has been left running for hours, or agents have kept your Mac busy for 5 minutes, you get one line at the top of your screen. That’s it.</p>
     </div>
     <div>
       <span class="ic" aria-hidden="true"><svg viewBox="0 0 28 28"><rect x="6" y="12" width="16" height="12" rx="3" fill="#2A0A1E"/><path d="M9.5 12V9a4.5 4.5 0 0 1 9 0v3" fill="none" stroke="#2A0A1E" stroke-width="2.4"/></svg></span>
@@ -361,6 +369,7 @@ footer div{border-top:2px solid #2a0a1e1f;padding-top:28px;display:flex;flex-wra
       <details><summary>Can it delete something I need?</summary><p>Only if you tick it. Nothing is selected in advance, and right before deleting it checks everything once more. What can come back goes to the Trash first. Docker images, worktrees and models are gone straight away; the row says so before you click.</p></details>
     </div>
     <div>
+      <details><summary>Does it warn me when agents keep my Mac too busy?</summary><p>Yes. When Claude Code or Codex keeps your Mac busy for 5 minutes, you get one line that names the project. A short burst of tests stays silent. Usage then shows advice you can copy into the chat. NibbleNotch doesn’t stop anything itself, and you can turn this heads-up off in Settings.</p></details>
       <details><summary>Why is NibbleNotch free?</summary><p>It was built in a few days with Claude Code. Asking money for a tool in your menu bar felt odd. If you like it, you can buy me a coffee. No pressure. Well, a little.</p></details>
       <details><summary>Does it work on a Mac without a notch?</summary><p>Yes. NibbleNotch then lives in the menu bar. With a second screen, choose Both: the notch on your MacBook and an icon in the menu bar of every screen.</p></details>
       <details><summary>How do I get new versions?</summary><p>NibbleNotch checks once a day. When a new version is out, a line appears at the notch. Click it to install.</p></details>
