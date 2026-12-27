@@ -4,16 +4,16 @@
     <title>NibbleNotch</title>
     <link>https://nibblenotch.app/</link>
     <item>
-      <title>NibbleNotch 2026.12.7</title>
-      <pubDate>Thu, 24 Dec 2026 19:58:37 +0000</pubDate>
-      <sparkle:version>2026.12.7</sparkle:version>
-      <sparkle:shortVersionString>2026.12.7</sparkle:shortVersionString>
+      <title>NibbleNotch 2026.12.8</title>
+      <pubDate>Sun, 27 Dec 2026 15:20:38 +0000</pubDate>
+      <sparkle:version>2026.12.8</sparkle:version>
+      <sparkle:shortVersionString>2026.12.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Warns again when your disk drops under 50, 25 and 10 GB, also on the same day. The warning stays until you open NibbleNotch.<br>
-Notices a disk that fills up within a day, and names where the space went: "Only 24 GB free. Claude session: 46 GB".<br>
-Finds the throwaway folders that scripts and tests leave behind by the thousands. They share one row under Check these first and go to the Trash together. Folders that are in use, changed in the last day or hold git work stay.<br>
-A heads-up that came while NibbleNotch was open is no longer lost.<br>]]></description>
-      <enclosure url="https://nibblenotch.app/NibbleNotch-2026.12.7.dmg" type="application/x-apple-diskimage" sparkle:edSignature="WJDYLehTyeHOYCJ7WK6TCTnajJ8Kla1uBEhMUX3m5tGBT/hGrWaUmMwAtEJakgariD3zdW3lsqxq/jdQ6js8AQ==" length="3505287"/>
+      <description><![CDATA[Usage now shows what Claude Code and Codex ask of your Mac: cores per project, tests and containers included.<br>
+A heads-up when agents keep your Mac busy for 5 minutes, or when memory stays short that long. A short burst of tests stays silent. At most once an hour and three times a day; turn it off in Settings.<br>
+Pick a project to see what could come back and copy the advice for its chat, like "do them one at a time". Later you see whether it helped. NibbleNotch stops nothing itself.<br>
+Busy on purpose? Click "Fine for" and it stays quiet about that project.<br>]]></description>
+      <enclosure url="https://nibblenotch.app/NibbleNotch-2026.12.8.dmg" type="application/x-apple-diskimage" sparkle:edSignature="cv7CPFuvKlD4HffMmYP+xvB6l2Br7cxVl9xgT1LYWOOqxeAhY4qOf+YtjPiXhy0N83jphBW3hDr+8dsaV3k+Dg==" length="3955969"/>
     </item>
   </channel>
 </rss>
